@@ -1,0 +1,6 @@
+# IntelliJ / build output
+out/
+*.iml
+
+# Local DB credentials
+db.properties
